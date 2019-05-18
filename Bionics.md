@@ -1,0 +1,36 @@
+## Welcome my son, welcome to the machine
+
+The Frontier Development Cyberization Department recommends Bionics for their superior performance.  Each one is better the original biological meat-stick.  Maintenance and powering them is easy with Front Development's solutions.  Made of plasteel and advanced components, the structure is sound.  The organic integration components are made with neutroamine and glitterworld medicine.  This combination allows seamless integration into the host's body.  You will wonder why you did not choose Frontier Development Bionics earlier!  Get yours today.
+
+**Research Required:**
+* Bionics
+* Fabrication
+
+**Produced at:**
+* Fabrication Bench
+
+**Parts List:**
+* Bionic Eye
+* Bionic Arm
+* Bionic Hand
+* Bionic Leg
+* Bionic Ear
+* Bionic Spine
+* Bionic Heart
+* Bionic Stomach
+* Bionic Lung
+* Bionic Kidney
+* Bionic Liver
+
+**Implants:**
+* Painshunt
+* Sleepshunt
+* Megashunt
+
+**Considerations:**
+* Bionics operate at reduced effectivess (50% of their current state) during SOLAR FLARES
+* Bionics require POWER
+* Bionics must be MAINTAINED
+* Bionics may suffer random BREAKDOWNS despite good maintenance
+* Bionics do not feel PAIN or BLEED
+* The Shunt-series implant reduces pain or the need to sleep by 50%, the Megashunt is a combined unit covering both
