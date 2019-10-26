@@ -9,7 +9,7 @@ FRONTIER DEVELOPMENT WILL PAY A HEFTY PRICE FOR ONE.  THE NECESSARY FUNDING HAS 
 No organs appear available yet.  The prominent scientists conjecture that it is because of the nature of Archotechs.  They are likely parts produced for work drones which do not have the same organic base of us.
 
 **Considerations:**
-* Powered but no maintenance is required and never breakdown
+* Powered but no [maintenance](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Maintenance) is required and never breakdown
 * They heal but do not bleed or feel pain
 * Not currently available to be produced by known means even at the most advanced glitter factories
 * Frontier Development Merchants will pay a huge bounty for these parts
