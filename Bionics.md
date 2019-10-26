@@ -2,9 +2,9 @@
 
 The Frontier Development Cyberization Department recommends Bionics for their superior performance.  Each one is better the original biological meat-stick.  Maintenance and powering them is easy with Front Development's solutions.  Made of plasteel and advanced components, the structure is sound.  The organic integration components are made with neutroamine and glitterworld medicine.  This combination allows seamless integration into the host's body.  You will wonder why you did not choose Frontier Development Bionics earlier!  Get yours today.
 
-1. Requirements
-2. Parts List
-3. Considerations
+1. [Requirements](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Bionics#requirements)
+2. [Parts List](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Bionics#parts-list)
+3. [Considerations](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Bionics#considerations)
 
 ## Requirements
 
