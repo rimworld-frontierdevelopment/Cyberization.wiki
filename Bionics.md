@@ -23,9 +23,9 @@ The Frontier Development Cyberization Department recommends Bionics for their su
 * Bionic Liver
 
 **Implants:**
-* Painshunt
-* Sleepshunt
-* Megashunt
+* Painshunt (Reduce pain by 50%)
+* Sleepshunt (Reduce tiredness by 50%)
+* Megashunt (Reduce tiredness and pain by 50%)
 
 **Considerations:**
 * Bionics operate at reduced effectivess (50% of their current state) during SOLAR FLARES
