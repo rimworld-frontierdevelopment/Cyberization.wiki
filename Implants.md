@@ -20,7 +20,9 @@ This series allows increased performance and skills or negating needs.
 * Megastopper
 
 Shunts reduce pain or tiredness by 50% and stoppers eliminate it.  Mega- units are combined pain and sleep all-in-ones.
+
 **On Pain units:** Pawns will have less (or no pain) and will down less frequently or not at all.  This means they will last longer during fights but will more likely die outright if they take too much damage.
+
 **On Sleep units:** Drugs that increase tiredness will still drop the rest need.  Sleep will restore rest.
 
 ### These Glitter-series models improve skills:
