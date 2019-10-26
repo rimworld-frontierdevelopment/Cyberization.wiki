@@ -26,7 +26,7 @@ These implants reduce their respective need to 0%.  See each page for a more det
 This series grants a bonus to all skills covered in them.  They also boast learning rate bonuses and allow pawns previously incapable to do tasks now!
 
 ## Considerations
-* Require power (except for brain implants)
+* Require [power](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Power) (except for brain implants)
 * Vulnerable to solar flares (25% reduction in efficiency during one)
-* Require maintenance
+* Require [maintenance](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Maintenance)
 * DO NOT suffer random breakdowns unlike bionics
