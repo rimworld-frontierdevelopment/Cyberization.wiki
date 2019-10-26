@@ -16,3 +16,10 @@ The robotic tier is the first tier of parts that requires power.  Replacements p
 * Robotic Leg
 * Robotic Jaw
 * Robotic Heart
+
+Considerations:
+* Robotics require POWER
+*** ROBOTICS DO NOT OPERATE DURING SOLAR FLARES**
+* Robotics must be MAINTAINED
+* Robotics may suffer random BREAKDOWNS despite good maintenance
+* Robotics do not feel PAIN or BLEED
