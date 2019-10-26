@@ -30,3 +30,4 @@ Jetpack Maniac
 * Heal with the user
 * Are not affected by solar activity until many other robotic/bionics
 * Require much more power than other classes of bionics
+* Most commonly found as quest rewards or in item caches
