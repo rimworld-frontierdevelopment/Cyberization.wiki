@@ -2,7 +2,7 @@
 
 Cyberization is a comprehensive prosthetic and bionic mod giving users many more options than vanilla or other mods.  The design goal is simple, add an in-depth and easy to use mod that enhances the prolific narrative component of Rimworld.  The constraints are also simple: minimal micromanagement and unnecessary content bloat.
 
-Key Inspiration Sources: [Ghost in the Shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell), [Cataclysm: Dark Days Ahead](https://cataclysmdda.org/), [Expanded Prosthetics and Organ Engineering (EPOE) Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=725956940), 
+Key Inspiration Sources: [Ghost in the Shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell), [Cataclysm: Dark Days Ahead](https://cataclysmdda.org/), [Expanded Prosthetics and Organ Engineering (EPOE) Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=725956940)
 
 ## If a technological feat is possible, man will do it. Almost as if it's wired into the core of our being.
 
