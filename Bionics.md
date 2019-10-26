@@ -16,23 +16,16 @@ The Frontier Development Cyberization Department recommends Bionics for their su
 * Fabrication Bench
 
 **Materials needed:**
-* Plasteel
-* Advanced components
-* Glitterworld Medicine
-* Neutroanime
+* Plasteel (4-15, depending on part)
+* Advanced components (2-4)
+* Neutroanime (4-15)
+* Glitterworld Medicine (2-4)
 
 ## Parts List:
-* Bionic Eye
-* Bionic Arm
-* Bionic Hand
-* Bionic Leg
-* Bionic Ear
-* Bionic Spine
-* Bionic Heart
-* Bionic Stomach
-* Bionic Lung
-* Bionic Kidney
-* Bionic Liver
+Vanilla parts 
+* Bionic Arm, Leg, Eye, Ear, Spine, Heart, Stomach
+New parts:
+* Bionic Hand, Lung, Kidney, Liver
 
 **[Implants:](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Implants#this-list-mitigates-needs)**
 * Painshunt (Reduce pain by 50%)
