@@ -27,7 +27,7 @@ Jetpack Maniac
 
 ## Remarkable Characteristics
 
-* No maintenance required
+* No [maintenance](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Maintenance) required
 * Heal with the user
 * Are not affected by solar activity until many other robotic/bionics
 * Require much more power than other classes of bionics
