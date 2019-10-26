@@ -2,6 +2,12 @@
 
 The Frontier Development Cyberization Department recommends Bionics for their superior performance.  Each one is better the original biological meat-stick.  Maintenance and powering them is easy with Front Development's solutions.  Made of plasteel and advanced components, the structure is sound.  The organic integration components are made with neutroamine and glitterworld medicine.  This combination allows seamless integration into the host's body.  You will wonder why you did not choose Frontier Development Bionics earlier!  Get yours today.
 
+1. Requirements
+2. Parts List
+3. Considerations
+
+## Requirements
+
 **Research Required:**
 * Bionics
 * Fabrication
@@ -9,7 +15,13 @@ The Frontier Development Cyberization Department recommends Bionics for their su
 **Produced at:**
 * Fabrication Bench
 
-**Parts List:**
+**Materials needed:**
+* Plasteel
+* Advanced components
+* Glitterworld Medicine
+* Neutroanime
+
+## Parts List:
 * Bionic Eye
 * Bionic Arm
 * Bionic Hand
@@ -27,7 +39,7 @@ The Frontier Development Cyberization Department recommends Bionics for their su
 * Sleepshunt (Reduce tiredness by 50%)
 * Megashunt (Reduce tiredness and pain by 50%)
 
-**Considerations:**
+## Considerations:
 1. Bionics operate at reduced effectivess (50% of their current state) during SOLAR FLARES
 2. Bionics require POWER
 3. Bionics must be MAINTAINED
