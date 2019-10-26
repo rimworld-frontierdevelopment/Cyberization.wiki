@@ -23,3 +23,10 @@ Jetpack Maniac
 * Archotech Arm
 * Archotech Leg
 * Archotech Vibroblade
+
+## Remarkable Characteristics
+
+* No maintenance required
+* Heal with the user
+* Are not affected by solar activity until many other robotic/bionics
+* Require much more power than other classes of bionics
