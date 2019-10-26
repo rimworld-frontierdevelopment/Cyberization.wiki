@@ -34,13 +34,13 @@ The Frontier Development Cyberization Department recommends Bionics for their su
 * Bionic Kidney
 * Bionic Liver
 
-**Implants:**
+**[Implants:](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Implants#this-list-mitigates-needs)**
 * Painshunt (Reduce pain by 50%)
 * Sleepshunt (Reduce tiredness by 50%)
 * Megashunt (Reduce tiredness and pain by 50%)
 
 ## Considerations:
-1. Bionics operate at reduced effectivess (50% of their current state) during SOLAR FLARES
+1. Bionics operate at reduced effectiveness (50% of their current state) during SOLAR FLARES
 2. Bionics require POWER
 3. Bionics must be MAINTAINED
 4. Bionics may suffer random BREAKDOWNS despite good maintenance
