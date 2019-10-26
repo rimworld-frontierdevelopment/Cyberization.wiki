@@ -21,6 +21,7 @@ Jetpack Maniac
 ## Known Part Manifest
 
 * Archotech Arm
+* Archotech Eye
 * Archotech Leg
 * Archotech Vibroblade
 
