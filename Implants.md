@@ -39,3 +39,4 @@ All Frontier Developments blade-style attachments are fully retractable and do n
 * Tuffskin (armor bonus)
 * Thermoskin (temperature bonus)
 * Photoskyn (Nutrition bonus in sunlight)
+* Solarskin (Recharge power in sunlight)
