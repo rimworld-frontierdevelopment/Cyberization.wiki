@@ -28,9 +28,9 @@ The Frontier Development Cyberization Department recommends Bionics for their su
 * Megashunt (Reduce tiredness and pain by 50%)
 
 **Considerations:**
-* Bionics operate at reduced effectivess (50% of their current state) during SOLAR FLARES
-* Bionics require POWER
-* Bionics must be MAINTAINED
-* Bionics may suffer random BREAKDOWNS despite good maintenance
-* Bionics do not feel PAIN or BLEED
-* The Shunt-series implant reduces pain or the need to sleep by 50%, the Megashunt is a combined unit covering both
+1. Bionics operate at reduced effectivess (50% of their current state) during SOLAR FLARES
+2. Bionics require POWER
+3. Bionics must be MAINTAINED
+4. Bionics may suffer random BREAKDOWNS despite good maintenance
+5. Bionics do not feel PAIN or BLEED
+6. The Shunt-series implant reduces pain or the need to sleep by 50%, the Megashunt is a combined unit covering both
