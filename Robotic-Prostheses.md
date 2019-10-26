@@ -1,4 +1,4 @@
-## Entry-level Cybernetics
+## Welcome my son, welcome to the machine
 
 The robotic tier is the first tier of parts that requires power.  Replacements prostheses are able to achieve on par results with the original biological equivalence.  They are a suitable low-cost replacement for organic limbs for those who are not able to regrow them.  They are made from steel, components, and chemfuel as lubricants.
 
