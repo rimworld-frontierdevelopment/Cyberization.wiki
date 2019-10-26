@@ -17,3 +17,9 @@ No organs appear available yet.  The prominent scientists conjecture that it is 
 Signed,
 
 Jetpack Maniac
+
+## Known Part Manifest
+
+* Archotech Arm
+* Archotech Leg
+* Archotech Vibroblade
