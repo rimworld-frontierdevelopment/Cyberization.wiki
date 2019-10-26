@@ -18,8 +18,8 @@ The robotic tier is the first tier of parts that requires power.  Replacements p
 * Robotic Heart
 
 Considerations:
-* Robotics require POWER
-* ** ROBOTICS DO NOT OPERATE DURING SOLAR FLARES**
-* Robotics must be MAINTAINED
-* Robotics may suffer random BREAKDOWNS despite good maintenance
-* Robotics do not feel PAIN or BLEED
+1. Robotics require POWER
+2. **ROBOTICS DO NOT OPERATE DURING SOLAR FLARES, THIS INCLUDES HEARTS AND MAY RESULT IN SERIOUS ILLNESS OR DEATH, FRONTIER DEVELOPMENTS IS NOT LIABLE FOR ANY NEGATIVE OUTCOMES**
+3. Robotics must be MAINTAINED
+4. Robotics may suffer random BREAKDOWNS despite good maintenance
+5. Robotics do not feel PAIN or BLEED
