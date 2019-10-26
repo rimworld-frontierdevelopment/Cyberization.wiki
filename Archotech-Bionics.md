@@ -1,4 +1,4 @@
-## FOR YOUR VISUAL ORBS ONLY
+## FOR YOUR VISUAL ORBS ONLY.
 
 To Johnny Nova,
 
