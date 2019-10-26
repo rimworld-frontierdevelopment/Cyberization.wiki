@@ -24,6 +24,7 @@ The Frontier Development Cyberization Department recommends Bionics for their su
 ## Parts List:
 Vanilla parts 
 * Bionic Arm, Leg, Eye, Ear, Spine, Heart, Stomach
+
 New parts:
 * Bionic Hand, Lung, Kidney, Liver
 
