@@ -2,10 +2,10 @@
 
 Implants are a new addition that allow parts to be added to existing parts.  No more will you have to choose between a power arm or bionic arm.  
 
-### [Brain Implants](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Implants#brain-implants)
-### [Eye Implants](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Implants#eye-implants)
-### [Hand Implants](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Implants#hand-implants)
-### [Skin Implants](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Implants#skin-implants)
+1. [Brain Implants](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Implants#brain-implants)
+2. [Eye Implants](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Implants#eye-implants)
+3. [Hand Implants](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Implants#hand-implants)
+4. [Skin Implants](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Implants#skin-implants)
 
 ## Brain Implants
 
