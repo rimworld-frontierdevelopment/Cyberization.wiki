@@ -24,6 +24,8 @@ Jetpack Maniac
 * Archotech Eye
 * Archotech Leg
 * Archotech Vibroblade
+* Vanometric Mini-cell
+* Archotech Quantum Cell
 
 ## Remarkable Characteristics
 
