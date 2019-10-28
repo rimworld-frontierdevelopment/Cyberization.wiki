@@ -1,8 +1,8 @@
 One of the new key mechanics for the mod is that many parts require power.
 
-1. Power Storage
-2. Recharging
-3. Caravaning
+1. [Power Storage](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Power#power-storage)
+2. [Recharging](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Power#recharging)
+3. [Caravaning](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Power#caravaning)
 
 ## Power Storage
 
