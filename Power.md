@@ -1,13 +1,17 @@
-One of the new key mechanics for the mod is that many parts require power.  
+One of the new key mechanics for the mod is that many parts require power.
 
-### Power Storage
+1. Power Storage
+2. Recharging
+3. Caravaning
 
-Storage comes in two options: implanted and worn.  Worn storage is a belt item just like a shield or smoke-pop belt.  It provides power to the Pawn wearing it.  Implanted storage is an implant that Pawns can have to hold storage.  It is surgically 
+## Power Storage
 
-### Recharging
+Storage comes in two options: implanted and worn.  Worn storage is a belt item just like a shield or smoke-pop belt.  It provides power to the Pawn wearing it.  Implanted storage is a surgical implant that Pawns can have to hold storage.  They can in multiple tiers with trade-offs between capacity and output.  Implants exist at the bionic level and up, no robotics exist.
 
-Pawns will seek out recharges when idle or when power drops low.  They can recharge directly from batteries or from charging pad (not yet implemented).
+## Recharging
 
-### Caravan Power Options
+Pawns will seek out recharges when idle or when power drops low.  They can recharge directly from batteries or from charging pad (WIP, needs art).
+
+## Caravaning
 
 Pawns will draw power from carried, charged batteries (uninstalled ones).
