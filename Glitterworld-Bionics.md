@@ -27,6 +27,6 @@ This series grants a bonus to all skills covered in them.  They also boast learn
 
 ## Considerations
 * Require [power](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Power) (except for brain implants)
-* Vulnerable to solar flares (25% reduction in efficiency during one)
+* NOT vulnerable to solar flares
 * Require [maintenance](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Maintenance)
 * DO NOT suffer random breakdowns unlike bionics
