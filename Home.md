@@ -16,7 +16,7 @@ Cyberization offers multiple tiers of parts available at various tech levels:
 2. [Simple Prosthetics](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Robotic-Prostheses) (Early industrial)
 3. [Robotic Prosthetics](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Robotic-Prostheses) (Powered, Late industrial)
 4. [Bionics](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Bionics) (Powered, Spacer)
-5. [Glitterworld Bionics](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Glitterworld-Bionics) (Powered, Spacer, purchase only)
+5. [Ultratech Bionics](https://github.com/rimworld-frontierdevelopment/Cyberization/wiki/Ultratech-Bionics) (Powered, Spacer+, purchase only)
 6. [Archotech Bionics](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Archotech-Bionics) (Powered, Post-spacer, quest reward only)
 
 Producible parts will be made on vanilla's existing benches to not add an excess of equipment.  Bionics are fabricated and the rest are machined.  The parts are in-line with the expectation of Vanilla's gameplay experience.
