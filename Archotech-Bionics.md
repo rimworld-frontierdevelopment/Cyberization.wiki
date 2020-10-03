@@ -11,7 +11,7 @@ No organs appear available yet.  The prominent scientists conjecture that it is 
 **Considerations:**
 * [Powered](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Power) but no [maintenance](https://github.com/rimworld-frontierdevelopment/Rimworld-Cyberization/wiki/Maintenance) is required and never breakdown
 * They heal but do not bleed or feel pain
-* Not currently available to be produced by known means even at the most advanced glitter factories
+* Not currently available to be produced by known means even at the most advanced ultrabionic factories
 * Frontier Development Merchants will pay a huge bounty for these parts
 
 Signed,
